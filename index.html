@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Srushti Lad | Portfolio</title>
+<meta name="description" content="Portfolio of Srushti Dasharath Lad — CSE student, Data Analyst & ML Enthusiast."/>
+<link rel="stylesheet" href="css/style.css"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<!-- ══ NAVBAR ══ -->
+<nav class="navbar">
+  <div class="nav-logo">S<span>.</span>Lad</div>
+  <div class="nav-links">
+    <a href="#" data-page="home" class="active">Home</a>
+    <a href="#" data-page="about">About</a>
+    <a href="#" data-page="skills">Skills</a>
+    <a href="#" data-page="projects">Projects</a>
+    <a href="#" data-page="experience">Experience</a>
+    <a href="#" data-page="contact">Contact</a>
+  </div>
+  <div class="hamburger"><span></span><span></span><span></span></div>
+</nav>
+
+<!-- ══════════════ HOME ══════════════ -->
+<div class="page active" id="home">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-left">
+      <div class="hero-badge">✨ Open to Opportunities</div>
+      <h1 class="hero-name">Srushti<br/><span>Dasharath Lad</span></h1>
+      <p class="hero-role">
+        <span id="typed"></span><span class="cursor"></span>
+      </p>
+      <p class="hero-desc">
+        CSE student passionate about turning raw data into meaningful insights. I build end-to-end analysis systems, ML models, and interactive dashboards that make data easy to understand.
+      </p>
+      <div class="hero-btns">
+        <a href="#" class="btn-primary" data-goto="projects">
+          <i class="fas fa-folder-open"></i> View Projects
+        </a>
+        <a href="#" class="btn-outline" data-goto="contact">
+          <i class="fas fa-envelope"></i> Contact Me
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><div class="stat-num">6+</div><div class="stat-lbl">Projects</div></div>
+        <div class="stat"><div class="stat-num">150+</div><div class="stat-lbl">LeetCode</div></div>
+        <div class="stat"><div class="stat-num">8.85</div><div class="stat-lbl">GPA</div></div>
+        <div class="stat"><div class="stat-num">1</div><div class="stat-lbl">Internship</div></div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-photo-ring">
+        <div class="hero-photo-inner">
+          <img src="images/srushti.png" alt="Srushti Lad"/>
+        </div>
+      </div>
+      <div class="hero-chips">
+        <div class="chip">🐍 Python</div>
+        <div class="chip">📊 Power BI</div>
+        <div class="chip">🗄️ MySQL</div>
+        <div class="chip">🤖 ML</div>
+        <div class="chip">📈 Data Analytics</div>
+        <div class="chip">⚡ Streamlit</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FEATURED PROJECTS -->
+  <div class="featured">
+    <div class="section-head">
+      <span class="section-tag">Featured Work</span>
+      <h2 class="section-title">Top Projects</h2>
+      <p class="section-sub">Highlights from my data analytics, ML, and AI work.</p>
+    </div>
+
+    <div class="featured-grid">
+
+      <!-- Card 1 -->
+      <div class="feat-card">
+        <div class="feat-img">
+          <img src="images/churn.png" alt="Customer Churn & Revenue Risk Analysis"/>
+          <div class="feat-overlay"></div>
+        </div>
+        <div class="feat-body">
+          <p class="feat-type">Solo · Data Analytics</p>
+          <h3 class="feat-title">Customer Churn & Revenue Risk Analysis</h3>
+          <p class="feat-desc">Analyzed 7,000+ telecom customer records using Python & MySQL, built a Logistic Regression churn model with sentiment analysis, and presented insights via a 3-page Power BI dashboard revealing $2.86M in revenue at risk.</p>
+          <div class="feat-tech">
+            <span class="ttag">Python</span>
+            <span class="ttag">MySQL</span>
+            <span class="ttag">Power BI</span>
+            <span class="ttag">Logistic Regression</span>
+          </div>
+          <a href="https://github.com/srushti-glitch" target="_blank" rel="noopener noreferrer" class="feat-btn">
+            <i class="fab fa-github"></i> GitHub
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="feat-card">
+        <div class="feat-img">
+          <img src="images/placement.jpg" alt="Smart Placement Analysis"/>
+          <div class="feat-overlay"></div>
+        </div>
+        <div class="feat-body">
+          <p class="feat-type">Solo · Data Analytics</p>
+          <h3 class="feat-title">Smart Placement Analysis System</h3>
+          <p class="feat-desc">Analyzed 150+ student records using Python & MySQL. Built a 3-page Power BI dashboard with KPI cards, slicers, and scatter plots revealing key placement insights.</p>
+          <div class="feat-tech">
+            <span class="ttag">Python</span>
+            <span class="ttag">Power BI</span>
+            <span class="ttag">MySQL</span>
+            <span class="ttag">Pandas</span>
+          </div>
+          <a href="https://github.com/srushti-glitch/Smart-Placement-Analysis" target="_blank" rel="noopener noreferrer" class="feat-btn">
+            <i class="fab fa-github"></i> GitHub
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="feat-card">
+        <div class="feat-img">
+          <img src="images/foodwaste.jpg" alt="Food Waste Analysis"/>
+          <div class="feat-overlay"></div>
+        </div>
+        <div class="feat-body">
+          <p class="feat-type">Solo · ML + Analytics</p>
+          <h3 class="feat-title">Food Waste Analysis & Prediction</h3>
+          <p class="feat-desc">End-to-end food waste prediction system with SQL pipeline, Scikit-learn ML model, and live Streamlit dashboard for real-time restaurant insights.</p>
+          <div class="feat-tech">
+            <span class="ttag">Python</span>
+            <span class="ttag">Streamlit</span>
+            <span class="ttag">Scikit-learn</span>
+            <span class="ttag">SQL</span>
+          </div>
+          <a href="https://github.com/srushti-glitch/food_waste_analysis_project" target="_blank" rel="noopener noreferrer" class="feat-btn">
+            <i class="fab fa-github"></i> GitHub
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="view-more-wrap">
+      <button class="btn-view-more" data-goto="projects">
+        View All Projects <i class="fas fa-arrow-right"></i>
+      </button>
+    </div>
+  </div>
+
+</div>
+
+<!-- ══════════════ ABOUT ══════════════ -->
+<div class="page" id="about">
+  <div class="section">
+    <span class="section-tag">About Me</span>
+    <h2 class="section-title">Who I Am</h2>
+    <p class="section-sub">My background, interests, and what drives me.</p>
+
+    <div class="about-grid">
+      <div>
+        <div class="about-bio">
+          <p>I'm <strong>Srushti Dasharath Lad</strong>, a third-year Computer Science Engineering student at Sharad Institute of Technology College of Engineering, Yadrav, maintaining a GPA of 8.85.</p>
+          <p>My core passion is <strong>data analysis</strong> — I love working with Python and SQL to clean messy datasets, discover patterns, and build dashboards that make data easy to understand. I believe good data visualization can change how decisions are made.</p>
+          <p>I've built end-to-end projects involving Machine Learning, Power BI, Streamlit, and MySQL. I enjoy the full journey — from raw data to a live interactive dashboard.</p>
+          <p>Outside of tech, I love <strong>music 🎵</strong> and <strong>travelling ✈️</strong> — both help me reset, stay creative, and gain new perspectives.</p>
+        </div>
+        <div class="info-rows">
+          <div class="info-row"><span class="info-label">📍 Location</span><span class="info-val">Palus, Maharashtra, India</span></div>
+          <div class="info-row"><span class="info-label">🎓 Degree</span><span class="info-val">B.Tech – CSE (2023–2027)</span></div>
+          <div class="info-row"><span class="info-label">⭐ GPA</span><span class="info-val">8.85 / 10</span></div>
+          <div class="info-row"><span class="info-label">📧 Email</span><span class="info-val"><a href="mailto:srushtilad3001@gmail.com">srushtilad3001@gmail.com</a></span></div>
+          <div class="info-row"><span class="info-label">💼 LinkedIn</span><span class="info-val"><a href="https://www.linkedin.com/in/srushti-lad-0565802a3" target="_blank" rel="noopener noreferrer">linkedin.com/in/srushti-lad</a></span></div>
+          <div class="info-row"><span class="info-label">🐙 GitHub</span><span class="info-val"><a href="https://github.com/srushti-glitch" target="_blank" rel="noopener noreferrer">github.com/srushti-glitch</a></span></div>
+          <div class="info-row"><span class="info-label">🧩 LeetCode</span><span class="info-val"><a href="https://leetcode.com/u/srushti0216/" target="_blank" rel="noopener noreferrer">leetcode.com/u/srushti0216</a></span></div>
+        </div>
+      </div>
+
+      <div class="cards-col">
+        <div class="mini-card">
+          <h4>🎵 Hobbies & Interests</h4>
+          <div class="tags">
+            <span class="tag">🎵 Music</span>
+            <span class="tag">✈️ Travelling</span>
+            <span class="tag">📊 Data Exploration</span>
+            <span class="tag">🧩 Problem Solving</span>
+            <span class="tag">💡 Learning New Tech</span>
+          </div>
+        </div>
+
+        <div class="mini-card">
+          <h4>🎓 Education</h4>
+          <div class="edu-item">
+            <p class="edu-deg">B.Tech – CSE</p>
+            <p class="edu-sch">Sharad Institute of Technology, Yadrav</p>
+            <p class="edu-yr">2023–2027 · GPA: 8.85 / 10</p>
+          </div>
+          <div class="edu-item">
+            <p class="edu-deg">HSC – 65.8%</p>
+            <p class="edu-sch">Dr. Patangrao Kadam Jr. College, Kundal</p>
+            <p class="edu-yr">2021–2023</p>
+          </div>
+          <div class="edu-item">
+            <p class="edu-deg">SSC – 94.2%</p>
+            <p class="edu-sch">Krantisinha Nana Patil EM School, Kundal</p>
+            <p class="edu-yr">2019–2021</p>
+          </div>
+        </div>
+
+        <div class="mini-card">
+          <h4>🏆 Quick Achievements</h4>
+          <div class="tags">
+            <span class="tag">🏅 DIPEX State Exhibition</span>
+            <span class="tag">💻 LeetCode SQL Certified</span>
+            <span class="tag">🤖 AI Tools Certified</span>
+            <span class="tag">🏆 Hackathon Participant</span>
+            <span class="tag">🎤 Innovation 2K24 Coordinator</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ SKILLS ══════════════ -->
+<div class="page" id="skills">
+  <div class="section">
+    <span class="section-tag">Skills</span>
+    <h2 class="section-title">My Tech Stack</h2>
+    <p class="section-sub">Tools and technologies I work with regularly.</p>
+    <div class="skills-grid">
+      <div class="skill-card"><div class="skill-icon">🐍</div><h3>Languages</h3><div class="stags"><span class="stag">Python</span><span class="stag">SQL</span><span class="stag">Core Java</span><span class="stag">JavaScript</span><span class="stag">C</span></div></div>
+      <div class="skill-card"><div class="skill-icon">📊</div><h3>Data & Analytics</h3><div class="stags"><span class="stag">Pandas</span><span class="stag">NumPy</span><span class="stag">Matplotlib</span><span class="stag">Seaborn</span><span class="stag">Power BI</span><span class="stag">Excel</span></div></div>
+      <div class="skill-card"><div class="skill-icon">🤖</div><h3>ML & AI</h3><div class="stags"><span class="stag">Scikit-learn</span><span class="stag">Streamlit</span><span class="stag">NLP</span><span class="stag">ML Models</span><span class="stag">OpenAI APIs</span></div></div>
+      <div class="skill-card"><div class="skill-icon">🌐</div><h3>Web & Databases</h3><div class="stags"><span class="stag">HTML</span><span class="stag">CSS</span><span class="stag">JavaScript</span><span class="stag">MySQL</span><span class="stag">DBMS</span></div></div>
+      <div class="skill-card"><div class="skill-icon">🛠️</div><h3>Tools & Platforms</h3><div class="stags"><span class="stag">Git</span><span class="stag">GitHub</span><span class="stag">VS Code</span><span class="stag">Jupyter Notebook</span></div></div>
+      <div class="skill-card"><div class="skill-icon">⚖️</div><h3>Domain Interest</h3><div class="stags"><span class="stag">Legal Technology</span><span class="stag">Process Automation</span><span class="stag">Document Workflow</span><span class="stag">Intelligent Systems</span></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ PROJECTS ══════════════ -->
+<div class="page" id="projects">
+  <div class="section">
+    <span class="section-tag">Projects</span>
+    <h2 class="section-title">What I've Built</h2>
+    <p class="section-sub">End-to-end projects covering data analytics, ML, and full-stack development.</p>
+    <div class="projects-grid">
+
+      <div class="proj-card">
+        <div class="proj-top-bar"></div>
+        <div class="proj-body">
+          <p class="proj-type">Solo · Data Analytics</p>
+          <h3 class="proj-title">Customer Churn & Revenue Risk Analysis</h3>
+          <p class="proj-desc">End-to-end churn analysis for a telecom company using Python, MySQL, and Power BI to identify revenue at risk and predict at-risk customers.</p>
+          <ul class="proj-highlights">
+            <li>Cleaned & engineered features from 7,000+ customer records</li>
+            <li>Found new customers churn ~4x more than loyal customers</li>
+            <li>Built Logistic Regression model to predict churn risk</li>
+            <li>Applied sentiment analysis on customer feedback for added signals</li>
+            <li>3-page Power BI dashboard surfacing $2.86M revenue at risk</li>
+          </ul>
+          <div class="proj-tech"><span class="ttag">Python</span><span class="ttag">MySQL</span><span class="ttag">Power BI</span><span class="ttag">Logistic Regression</span><span class="ttag">Sentiment Analysis</span></div>
+          <div class="proj-links">
+            <a href="https://github.com/srushti-glitch" target="_blank" rel="noopener noreferrer" class="pbtn-gh"><i class="fab fa-github"></i> GitHub</a>
+            <a href="https://srushti-glitch.github.io/Portfolio/" target="_blank" rel="noopener noreferrer" class="pbtn-demo"><i class="fas fa-external-link-alt"></i> Live</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-card">
+        <div class="proj-top-bar"></div>
+        <div class="proj-body">
+          <p class="proj-type">Solo · Data Analytics</p>
+          <h3 class="proj-title">Smart Placement Analysis System</h3>
+          <p class="proj-desc">Analyzed 150+ student records to surface placement trends using Python, MySQL, and Power BI.</p>
+          <ul class="proj-highlights">
+            <li>Ran 9 SQL queries across CGPA, skills, internship data</li>
+            <li>Built 3-page Power BI dashboard with KPI cards & slicers</li>
+            <li>Internship holders placed at 85% vs 52% without</li>
+            <li>ML-skilled students earned 7.1 LPA vs 5.2 LPA average</li>
+          </ul>
+          <div class="proj-tech"><span class="ttag">Python</span><span class="ttag">Pandas</span><span class="ttag">MySQL</span><span class="ttag">Power BI</span><span class="ttag">Matplotlib</span><span class="ttag">Seaborn</span></div>
+          <div class="proj-links"><a href="https://github.com/srushti-glitch/Smart-Placement-Analysis" target="_blank" rel="noopener noreferrer" class="pbtn-gh"><i class="fab fa-github"></i> GitHub</a></div>
+        </div>
+      </div>
+
+      <div class="proj-card">
+        <div class="proj-top-bar"></div>
+        <div class="proj-body">
+          <p class="proj-type">Solo · ML + Analytics</p>
+          <h3 class="proj-title">Food Waste Analysis & Prediction</h3>
+          <p class="proj-desc">End-to-end food waste prediction system using Python, MySQL, Scikit-learn and Streamlit.</p>
+          <ul class="proj-highlights">
+            <li>SQL pipeline: extraction from MySQL database</li>
+            <li>ML model for predicting waste quantity</li>
+            <li>Live Streamlit dashboard for real-time insights</li>
+          </ul>
+          <div class="proj-tech"><span class="ttag">Python</span><span class="ttag">Streamlit</span><span class="ttag">SQL</span><span class="ttag">Scikit-learn</span><span class="ttag">MySQL</span></div>
+          <div class="proj-links"><a href="https://github.com/srushti-glitch/food_waste_analysis_project" target="_blank" rel="noopener noreferrer" class="pbtn-gh"><i class="fab fa-github"></i> GitHub</a></div>
+        </div>
+      </div>
+
+      <div class="proj-card">
+        <div class="proj-top-bar"></div>
+        <div class="proj-body">
+          <p class="proj-type">Team (4) · Full Stack</p>
+          <h3 class="proj-title">Expiry-Based Dynamic Discount System</h3>
+          <p class="proj-desc">Full-stack system automating expiry-based product discounting and inventory management.</p>
+          <ul class="proj-highlights">
+            <li>Automated expiry-based discount calculation</li>
+            <li>Normalized MySQL schema with CRUD operations</li>
+            <li>React.js frontend + Node.js backend</li>
+          </ul>
+          <div class="proj-tech"><span class="ttag">React.js</span><span class="ttag">Node.js</span><span class="ttag">MySQL</span></div>
+          <div class="proj-links"><a href="https://github.com/srushti-glitch/Expiry_based_system" target="_blank" rel="noopener noreferrer" class="pbtn-gh"><i class="fab fa-github"></i> GitHub</a></div>
+        </div>
+      </div>
+
+      <div class="proj-card">
+        <div class="proj-top-bar"></div>
+        <div class="proj-body">
+          <p class="proj-type">Team · AI / Hackathon</p>
+          <h3 class="proj-title">FedEx DCA AI Platform</h3>
+          <p class="proj-desc">AI-powered debt collection automation platform with SOP tracking and real-time KPI dashboards.</p>
+          <ul class="proj-highlights">
+            <li>AI-driven debt recovery process automation</li>
+            <li>SOP & SLA workflow automation with Python</li>
+            <li>Real-time dashboards for monitoring</li>
+          </ul>
+          <div class="proj-tech"><span class="ttag">Python</span><span class="ttag">ML</span><span class="ttag">Automation</span></div>
+          <div class="proj-links"><a href="https://github.com/srushti-glitch/FedEx-DCA-AI-Platform" target="_blank" rel="noopener noreferrer" class="pbtn-gh"><i class="fab fa-github"></i> GitHub</a></div>
+        </div>
+      </div>
+
+      <div class="proj-card">
+        <div class="proj-top-bar"></div>
+        <div class="proj-body">
+          <p class="proj-type">Solo · Web Development</p>
+          <h3 class="proj-title">Fun & Easy Learn</h3>
+          <p class="proj-desc">6-section interactive learning web application for children built during internship.</p>
+          <ul class="proj-highlights">
+            <li>Covers alphabets, animals, colors, fruits, numbers</li>
+            <li>Clean responsive UI with engaging visuals</li>
+            <li>Built independently during internship</li>
+          </ul>
+          <div class="proj-tech"><span class="ttag">HTML</span><span class="ttag">CSS</span><span class="ttag">JavaScript</span></div>
+          <div class="proj-links">
+            <a href="https://github.com/srushti-glitch/Fun-And-Easy-Learn" target="_blank" rel="noopener noreferrer" class="pbtn-gh"><i class="fab fa-github"></i> GitHub</a>
+            <a href="https://srushti-glitch.github.io/Fun-And-Easy-Learn" target="_blank" rel="noopener noreferrer" class="pbtn-demo"><i class="fas fa-external-link-alt"></i> Live</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ EXPERIENCE ══════════════ -->
+<div class="page" id="experience">
+  <div class="section">
+    <span class="section-tag">Experience</span>
+    <h2 class="section-title">My Journey</h2>
+    <p class="section-sub">Work experience, certifications, and achievements.</p>
+
+    <h3 style="font-family:'Poppins',sans-serif;color:var(--primary);font-size:1rem;margin-bottom:20px;margin-top:8px">💼 Work Experience</h3>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-header">
+            <p class="tl-title">Web Developer Intern</p>
+            <span class="tl-date">Jun 2025 – Aug 2025</span>
+          </div>
+          <p class="tl-org">Infoyashanand Technology Pvt. Ltd, Sangli</p>
+          <ul class="tl-pts">
+            <li>Developed 5+ responsive web pages including landing pages and HTML forms using HTML, CSS, and JavaScript.</li>
+            <li>Independently built a 6-section interactive learning web application for children covering alphabets, animals, colors, fruits, and numbers.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="font-family:'Poppins',sans-serif;color:var(--primary);font-size:1rem;margin-bottom:20px;margin-top:44px">📜 Certifications</h3>
+    <div class="certs-grid">
+      <div class="cert-card"><div class="cert-icon">🏅</div><div class="cert-info"><h4>LeetCode SQL Certification</h4><p>Verified proficiency in writing and optimizing SQL queries</p></div></div>
+      <div class="cert-card"><div class="cert-icon">🤖</div><div class="cert-info"><h4>AI Tools Workshop</h4><p>Hands-on training in practical AI tools and automation applications</p></div></div>
+      <div class="cert-card"><div class="cert-icon">💻</div><div class="cert-info"><h4>LeetCode Problem Solving</h4><p>Solved 100–200 problems covering Arrays, Strings, SQL, and DSA</p></div></div>
+    </div>
+
+    <h3 style="font-family:'Poppins',sans-serif;color:var(--primary);font-size:1rem;margin-bottom:20px;margin-top:44px">🏆 Achievements & Activities</h3>
+    <div class="ach-grid">
+      <div class="ach-card"><h4>🏅 DIPEX State-Level Exhibition</h4><p>Selected via idea submission and presentation review to present at DIPEX — one of India's largest state-level engineering exhibitions across Maharashtra and Goa.</p></div>
+      <div class="ach-card"><h4>🤖 Hackathon Participant</h4><p>Built an AI-based Debt Collection Platform (FedEx DCA) using Python and ML. Managed team collaboration via GitHub.</p></div>
+      <div class="ach-card"><h4>🎤 Innovation 2K24 Coordinator</h4><p>Organized and managed the college-level Innovation 2K24 technical event end-to-end, coordinating teams and execution.</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ CONTACT ══════════════ -->
+<div class="page" id="contact">
+  <div class="section">
+    <span class="section-tag">Contact</span>
+    <h2 class="section-title">Get In Touch</h2>
+    <p class="section-sub">Reach out for opportunities, collaborations, or just a hello!</p>
+
+    <div class="contact-grid">
+      <div class="contact-list">
+        <div class="contact-item"><div class="c-icon">📞</div><div class="c-info"><h4>Phone</h4><a href="tel:+919404177004">+91 9404177004</a></div></div>
+        <div class="contact-item"><div class="c-icon">✉️</div><div class="c-info"><h4>Email</h4><a href="mailto:srushtilad3001@gmail.com">srushtilad3001@gmail.com</a></div></div>
+        <div class="contact-item"><div class="c-icon"><i class="fab fa-linkedin" style="color:var(--primary)"></i></div><div class="c-info"><h4>LinkedIn</h4><a href="https://www.linkedin.com/in/srushti-lad-0565802a3" target="_blank" rel="noopener noreferrer">linkedin.com/in/srushti-lad-0565802a3</a></div></div>
+        <div class="contact-item"><div class="c-icon"><i class="fab fa-github" style="color:var(--primary)"></i></div><div class="c-info"><h4>GitHub</h4><a href="https://github.com/srushti-glitch" target="_blank" rel="noopener noreferrer">github.com/srushti-glitch</a></div></div>
+        <div class="contact-item"><div class="c-icon">🧩</div><div class="c-info"><h4>LeetCode</h4><a href="https://leetcode.com/u/srushti0216/" target="_blank" rel="noopener noreferrer">leetcode.com/u/srushti0216</a></div></div>
+        <div class="contact-item"><div class="c-icon">📍</div><div class="c-info"><h4>Location</h4><p>Palus, Maharashtra, India</p></div></div>
+      </div>
+
+      <div class="contact-form">
+        <h3>Send a Message 💬</h3>
+        <form id="contact-form" action="https://formspree.io/f/mvzjlwob" method="POST">
+          <div class="form-group"><label>Your Name</label><input type="text" name="name" placeholder="John Doe" required/></div>
+          <div class="form-group"><label>Your Email</label><input type="email" name="email" placeholder="john@example.com" required/></div>
+          <div class="form-group"><label>Subject</label><input type="text" name="subject" placeholder="Internship / Collaboration / Hello!" required/></div>
+          <div class="form-group"><label>Message</label><textarea name="message" placeholder="Write your message here..." required></textarea></div>
+          <button type="submit" class="form-submit">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>Designed & Built by <strong>Srushti Dasharath Lad</strong> &nbsp;|&nbsp;
+    <a href="https://github.com/srushti-glitch" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
+    <a href="https://www.linkedin.com/in/srushti-lad-0565802a3" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i> LinkedIn</a>
+    <a href="https://leetcode.com/u/srushti0216/" target="_blank" rel="noopener noreferrer">🧩 LeetCode</a>
+  </p>
+</footer>
+<button class="scroll-top" title="Back to top">↑</button>
+<script src="js/main.js"></script>
+</body>
+</html>
